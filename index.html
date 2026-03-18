@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/libs/bootstrap/node_modules/bootstrap/dist/css/bootstrap.min.css" />
+    <script src="assets/libs/bootstrap/node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+</head>
+
+<body>
+    <button class="btn btn-primary" onclick="Toast.showDynamicToast('primary')">
+        Toast
+    </button>
+    <button class="btn btn-warning" onclick="Toast.showDynamicToast('warning')">
+        Toast
+    </button>
+    <button class="btn btn-success" onclick="Toast.showDynamicToast('success')">
+        Toast
+    </button>
+    <button class="btn btn-danger" onclick="Toast.showDynamicToast('danger')">
+        Toast
+    </button>
+    <button class="btn btn-secondary" onclick="Toast.showDynamicToast('secondary')">
+        Toast
+    </button>
+
+    <script src="Toast.js"></script>
+    <script>Toast.main()</script>
+</body>
+
+</html>
